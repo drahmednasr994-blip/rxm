@@ -1,0 +1,24 @@
+{
+  "name": "عيادة دار السلام البيطرية د. أحمد نصر",
+  "short_name": "عيادة دار السلام",
+  "description": "نظام كتابة وإرسال الروشتات البيطرية عبر واتساب مع حاسبة الجرعات وتذكير المواعيد",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#12263F",
+  "theme_color": "#12263F",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "./logo-icon.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    },
+    {
+      "src": "./logo-full.jpg",
+      "sizes": "600x600",
+      "type": "image/jpeg"
+    }
+  ]
+}
